@@ -13,6 +13,20 @@ An Android phone talks **directly** to a Pioneer DJ / AlphaTheta DJM mixer over 
 | DJM-S7, DJM-S9 | **Inferred** (copied from the S11 because the manual lists match). Sends **only** after you turn on *Allow unverified tables*. |
 | DJM-S5, DJM-S3, any other 2B73/08E4 device | Shows the model or USB VID:PID and **"Routing not supported yet"**. Sends nothing. |
 
+## Using the DJM-T1 with an iPad
+
+This Android app is **for anyone using the DJM-T1 with an iPad**. iPadOS does not allow user apps to send vendor USB
+control transfers, so an iPad app cannot change the DJM-T1's USB input routing itself. Use this app on an Android phone
+to set the routing, then move the mixer to the iPad:
+
+1. Power on the DJM-T1 and plug its USB cable into your **Android phone** (via USB-OTG) with this app installed.
+2. Select **CD/LINE** or **PHONO** for CH1 / CH2 (plus any USB 5/6 source or output level setting you want).
+3. Unplug the USB cable from the Android phone and plug it straight into your **iPad**. You're good to go:
+   the mixer keeps the routing while it stays powered on.
+
+> **Power-cycle note:** the DJM-T1 resets its USB input routing back to default every time you turn the mixer off and
+> back on. After a power restart, repeat these steps whenever you need non-default routing (for example **PHONO** for DVS).
+
 ## 1. What you need
 
 **Phone:** it must support **USB OTG (host mode)**, which most phones from ~2014 on do.

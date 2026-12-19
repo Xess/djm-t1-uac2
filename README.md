@@ -13,7 +13,24 @@ with no Pioneer driver installed.
 |---|---|
 | [`firmware/`](firmware/) | Stage 3.1 UAC2 firmware patch: Python patcher + verifier scripts, test guide, feasibility study, reverse-engineering notes and evidence |
 | [`macos-routing-app/`](macos-routing-app/) | **DJM-T1 Routing** — native macOS menu-bar app (Swift/AppKit/IOKit) that switches CH1/CH2 CD/LINE ↔ PHONO, USB 5/6 source and output level, and re-applies saved settings automatically when the DJM-T1 is plugged in |
-| [`android-routing-app/`](android-routing-app/) | **DJM Routing** v1.3 — Android (USB OTG) routing utility for Pioneer DJM mixers, including the DJM-T1 |
+| [`android-routing-app/`](android-routing-app/) | **DJM Routing** v1.3 — Android (USB OTG) routing utility for Pioneer DJM mixers, including the DJM-T1. For DJM-T1 + iPad users: set the routing from the phone, then plug the mixer into the iPad |
+
+## Using the DJM-T1 with an iPad (Android utility)
+
+The Android routing utility (`PioneerRouting-1.3.apk`) is **for anyone using the DJM-T1 with an iPad**.
+iPadOS does not allow user apps to send vendor USB control transfers, so an iPad app cannot change the DJM-T1's
+USB input routing itself. An Android phone can: set the routing from the phone first, then move the mixer to the iPad.
+
+1. Power on the DJM-T1 and plug its USB cable into your **Android phone** (via USB-OTG) running the Android routing app.
+2. In the app, select **CD/LINE** or **PHONO** for CH1 / CH2 (plus any USB 5/6 source or output level setting you want).
+3. Unplug the USB cable from the Android phone and plug it straight into your **iPad**. You're good to go:
+   the mixer keeps the routing while it stays powered on.
+
+> **Power-cycle note:** the DJM-T1 resets its USB input routing back to default every time you turn the mixer off and
+> back on. After a power restart, repeat the steps above whenever you need non-default routing (for example **PHONO** for DVS).
+
+On a Mac you don't need the Android app: the macOS menu-bar utility ([`macos-routing-app/`](macos-routing-app/))
+sets the routing directly and can re-apply your saved settings automatically when the DJM-T1 is plugged in.
 
 ## Downloads (ready to use)
 
