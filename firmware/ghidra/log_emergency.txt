@@ -1,0 +1,96 @@
+openjdk version "25.0.5.1" 2026-11-17
+OpenJDK Runtime Environment (build 25.0.5.1+2-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 25.0.5.1+2-1-deb13u1-Debian, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/box/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/box/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1187 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 148 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2546 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 96 extension points (47 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/ghidra_12.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /workspace/djm-t1/ghidra/scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /workspace/djm-t1/ghidra/project/djmt1 (HeadlessAnalyzer)  
+INFO  Opening project: /workspace/djm-t1/ghidra/project/djmt1 (HeadlessProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /workspace/djm-t1/ghidra/project/djmt1 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///workspace/djm-t1/ghidra/djmt1_v300_emergency.bin (HeadlessAnalyzer)  
+INFO  Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0") (ProgramLoader)  
+INFO  Successfully applied "-loader-blockName" to "Block Name" (old: "", new: "flash_cs0") (ProgramLoader)  
+INFO  Using Loader: Raw Binary (ProgramLoader)  
+INFO  Using Language/Compiler: SuperH:BE:32:SH-2A:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib/x86_64-linux-gnu/jni, /usr/lib/x86_64-linux-gnu, /usr/lib/jni] (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  /djmt1_v300_emergency.bin: file deleted (box) (LocalFileSystem)  
+INFO  Deleted local file djmt1_v300_emergency.bin (GhidraFileData)  
+WARN  REPORT: Removed conflicting program file from project: /djmt1_v300_emergency.bin (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DjmSetup.java 'emergency'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /workspace/djm-t1/ghidra/scripts/DjmSetup.java (HeadlessAnalyzer)  
+INFO  DjmSetup.java> labels: 476 (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///workspace/djm-t1/ghidra/djmt1_v300_emergency.bin (HeadlessAnalyzer)  
+WARN  Decompiling 2000e010, pcode error at 2c02001e: Could not follow disassembly flow into non-existing memory at 2c02001e (DecompileCallback)  
+INFO  Packed database cache: /var/tmp/box-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+WARN  Decompiling 20050010, pcode error at 2c05001e: Could not follow disassembly flow into non-existing memory at 2c05001e (DecompileCallback)  
+INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.467 secs
+    Apply Data Archives                        0.465 secs
+    Basic Constant Reference Analyzer          1.021 secs
+    Call Convention ID                         0.002 secs
+    Call-Fixup Installer                       0.009 secs
+    Create Address Tables                      0.025 secs
+    Create Address Tables - One Time           8.195 secs
+    Create Function                            0.084 secs
+    Data Reference                             0.254 secs
+    Decompiler Switch Analysis                 7.852 secs
+    Demangler GNU                              0.025 secs
+    Disassemble Entry Points                   0.002 secs
+    Embedded Media                             0.050 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.017 secs
+    Non-Returning Functions - Discovered       0.048 secs
+    Reference                                  0.495 secs
+    Shared Return Calls                        0.065 secs
+    Source Language Support                    0.002 secs
+    Stack                                      0.192 secs
+    Subroutine References                      0.107 secs
+    Subroutine References - One Time           0.005 secs
+    Variadic Function Signature Override       1.129 secs
+-----------------------------------------------------
+     Total Time   20 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///workspace/djm-t1/ghidra/djmt1_v300_emergency.bin (HeadlessAnalyzer)  
+INFO  /djmt1_v300_emergency.bin: file created (box) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /djmt1_v300_emergency.bin (djmt1:/djmt1_v300_emergency.bin) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

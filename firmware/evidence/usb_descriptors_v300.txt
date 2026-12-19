@@ -1,0 +1,90 @@
+=== copy A (emergency/app @0x0E000 region) at flash 0x1e5e4
+DEVICE: bcdUSB=0200 class=00 mps0=64 VID=08e4 PID=015e bcdDevice=0000 iMfr=1 iProd=2 iSer=0 nCfg=1
+DEVICE_QUALIFIER: 0a 06 00 02 00 00 00 40 01 00 (present => high-speed capable)
+CONFIG #0 at 0x1e600 wTotalLength=169 attrs=0xc0 maxpower=0
+  +000 len=9 type=0x04 09 04 00 00 00 ff 00 00 02   <INTERFACE #0 alt 0 eps=0 class=ff/00/00>
+  +009 len=9 type=0x04 09 04 00 01 02 ff 00 00 02   <INTERFACE #0 alt 1 eps=2 class=ff/00/00>
+  +012 len=9 type=0x05 09 05 01 05 ff 03 01 00 00   <EP 0x01 OUT iso async wMaxPacket=1023 (mult 0) bInterval=1>
+  +01b len=9 type=0x05 09 05 82 05 ff 03 01 00 00   <EP 0x82 IN iso async wMaxPacket=1023 (mult 0) bInterval=1>
+  +024 len=9 type=0x04 09 04 01 00 00 01 01 00 04   <INTERFACE #1 alt 0 eps=0 class=01/01/00>
+  +02d len=9 type=0x24 09 24 01 00 01 09 00 01 02   <class-specific interface>
+  +036 len=9 type=0x04 09 04 02 00 02 01 03 00 00   <INTERFACE #2 alt 0 eps=2 class=01/03/00>
+  +03f len=7 type=0x24 07 24 01 00 01 41 00   <class-specific interface>
+  +046 len=6 type=0x24 06 24 02 01 01 00   <class-specific interface>
+  +04c len=6 type=0x24 06 24 02 02 02 00   <class-specific interface>
+  +052 len=9 type=0x24 09 24 03 02 03 01 01 01 00   <class-specific interface>
+  +05b len=9 type=0x24 09 24 03 01 04 01 02 01 00   <class-specific interface>
+  +064 len=9 type=0x05 09 05 04 02 40 00 00 00 00   <EP 0x04 OUT bulk  wMaxPacket=64 (mult 0) bInterval=0>
+  +06d len=5 type=0x25 05 25 01 01 01   <class-specific endpoint>
+  +072 len=9 type=0x05 09 05 85 02 40 00 00 00 00   <EP 0x85 IN bulk  wMaxPacket=64 (mult 0) bInterval=0>
+  +07b len=5 type=0x25 05 25 01 01 04   <class-specific endpoint>
+  +080 len=9 type=0x04 09 04 03 00 02 03 00 00 06   <INTERFACE #3 alt 0 eps=2 class=03/00/00>
+  +089 len=9 type=0x21 09 21 10 01 00 01 22 34 00   <HID descriptor, report len 52>
+  +092 len=7 type=0x05 07 05 06 03 40 00 01   <EP 0x06 OUT intr  wMaxPacket=64 (mult 0) bInterval=1>
+  +099 len=7 type=0x05 07 05 87 03 40 00 01   <EP 0x87 IN intr  wMaxPacket=64 (mult 0) bInterval=1>
+CONFIG #1 at 0x1e6a9 wTotalLength=169 attrs=0xc0 maxpower=0
+  +000 len=9 type=0x04 09 04 00 00 00 ff 00 00 02   <INTERFACE #0 alt 0 eps=0 class=ff/00/00>
+  +009 len=9 type=0x04 09 04 00 01 02 ff 00 00 02   <INTERFACE #0 alt 1 eps=2 class=ff/00/00>
+  +012 len=9 type=0x05 09 05 01 05 00 04 04 00 00   <EP 0x01 OUT iso async wMaxPacket=1024 (mult 0) bInterval=4>
+  +01b len=9 type=0x05 09 05 82 05 00 04 04 00 00   <EP 0x82 IN iso async wMaxPacket=1024 (mult 0) bInterval=4>
+  +024 len=9 type=0x04 09 04 01 00 00 01 01 00 04   <INTERFACE #1 alt 0 eps=0 class=01/01/00>
+  +02d len=9 type=0x24 09 24 01 00 01 09 00 01 02   <class-specific interface>
+  +036 len=9 type=0x04 09 04 02 00 02 01 03 00 00   <INTERFACE #2 alt 0 eps=2 class=01/03/00>
+  +03f len=7 type=0x24 07 24 01 00 01 41 00   <class-specific interface>
+  +046 len=6 type=0x24 06 24 02 01 01 00   <class-specific interface>
+  +04c len=6 type=0x24 06 24 02 02 02 00   <class-specific interface>
+  +052 len=9 type=0x24 09 24 03 02 03 01 01 01 00   <class-specific interface>
+  +05b len=9 type=0x24 09 24 03 01 04 01 02 01 00   <class-specific interface>
+  +064 len=9 type=0x05 09 05 04 02 00 02 00 00 00   <EP 0x04 OUT bulk  wMaxPacket=512 (mult 0) bInterval=0>
+  +06d len=5 type=0x25 05 25 01 01 01   <class-specific endpoint>
+  +072 len=9 type=0x05 09 05 85 02 00 02 00 00 00   <EP 0x85 IN bulk  wMaxPacket=512 (mult 0) bInterval=0>
+  +07b len=5 type=0x25 05 25 01 01 04   <class-specific endpoint>
+  +080 len=9 type=0x04 09 04 03 00 02 03 00 00 06   <INTERFACE #3 alt 0 eps=2 class=03/00/00>
+  +089 len=9 type=0x21 09 21 11 01 00 01 22 34 00   <HID descriptor, report len 52>
+  +092 len=7 type=0x05 07 05 06 03 40 00 05   <EP 0x06 OUT intr  wMaxPacket=64 (mult 0) bInterval=5>
+  +099 len=7 type=0x05 07 05 87 03 40 00 04   <EP 0x87 IN intr  wMaxPacket=64 (mult 0) bInterval=4>
+=== copy B (main app @0x50000, SDRAM 0x0C080AA4) at flash 0x80aa4
+DEVICE: bcdUSB=0200 class=00 mps0=64 VID=08e4 PID=015e bcdDevice=0000 iMfr=1 iProd=2 iSer=0 nCfg=1
+DEVICE_QUALIFIER: 0a 06 00 02 00 00 00 40 01 00 (present => high-speed capable)
+CONFIG #0 at 0x80ac0 wTotalLength=169 attrs=0xc0 maxpower=0
+  +000 len=9 type=0x04 09 04 00 00 00 ff 00 00 02   <INTERFACE #0 alt 0 eps=0 class=ff/00/00>
+  +009 len=9 type=0x04 09 04 00 01 02 ff 00 00 02   <INTERFACE #0 alt 1 eps=2 class=ff/00/00>
+  +012 len=9 type=0x05 09 05 01 05 ff 03 01 00 00   <EP 0x01 OUT iso async wMaxPacket=1023 (mult 0) bInterval=1>
+  +01b len=9 type=0x05 09 05 82 05 ff 03 01 00 00   <EP 0x82 IN iso async wMaxPacket=1023 (mult 0) bInterval=1>
+  +024 len=9 type=0x04 09 04 01 00 00 01 01 00 04   <INTERFACE #1 alt 0 eps=0 class=01/01/00>
+  +02d len=9 type=0x24 09 24 01 00 01 09 00 01 02   <class-specific interface>
+  +036 len=9 type=0x04 09 04 02 00 02 01 03 00 00   <INTERFACE #2 alt 0 eps=2 class=01/03/00>
+  +03f len=7 type=0x24 07 24 01 00 01 41 00   <class-specific interface>
+  +046 len=6 type=0x24 06 24 02 01 01 00   <class-specific interface>
+  +04c len=6 type=0x24 06 24 02 02 02 00   <class-specific interface>
+  +052 len=9 type=0x24 09 24 03 02 03 01 01 01 00   <class-specific interface>
+  +05b len=9 type=0x24 09 24 03 01 04 01 02 01 00   <class-specific interface>
+  +064 len=9 type=0x05 09 05 04 02 40 00 00 00 00   <EP 0x04 OUT bulk  wMaxPacket=64 (mult 0) bInterval=0>
+  +06d len=5 type=0x25 05 25 01 01 01   <class-specific endpoint>
+  +072 len=9 type=0x05 09 05 85 02 40 00 00 00 00   <EP 0x85 IN bulk  wMaxPacket=64 (mult 0) bInterval=0>
+  +07b len=5 type=0x25 05 25 01 01 04   <class-specific endpoint>
+  +080 len=9 type=0x04 09 04 03 00 02 03 00 00 06   <INTERFACE #3 alt 0 eps=2 class=03/00/00>
+  +089 len=9 type=0x21 09 21 10 01 00 01 22 34 00   <HID descriptor, report len 52>
+  +092 len=7 type=0x05 07 05 06 03 20 00 01   <EP 0x06 OUT intr  wMaxPacket=32 (mult 0) bInterval=1>
+  +099 len=7 type=0x05 07 05 87 03 10 00 01   <EP 0x87 IN intr  wMaxPacket=16 (mult 0) bInterval=1>
+CONFIG #1 at 0x80b69 wTotalLength=169 attrs=0xc0 maxpower=0
+  +000 len=9 type=0x04 09 04 00 00 00 ff 00 00 02   <INTERFACE #0 alt 0 eps=0 class=ff/00/00>
+  +009 len=9 type=0x04 09 04 00 01 02 ff 00 00 02   <INTERFACE #0 alt 1 eps=2 class=ff/00/00>
+  +012 len=9 type=0x05 09 05 01 05 00 04 04 00 00   <EP 0x01 OUT iso async wMaxPacket=1024 (mult 0) bInterval=4>
+  +01b len=9 type=0x05 09 05 82 05 00 04 04 00 00   <EP 0x82 IN iso async wMaxPacket=1024 (mult 0) bInterval=4>
+  +024 len=9 type=0x04 09 04 01 00 00 01 01 00 04   <INTERFACE #1 alt 0 eps=0 class=01/01/00>
+  +02d len=9 type=0x24 09 24 01 00 01 09 00 01 02   <class-specific interface>
+  +036 len=9 type=0x04 09 04 02 00 02 01 03 00 00   <INTERFACE #2 alt 0 eps=2 class=01/03/00>
+  +03f len=7 type=0x24 07 24 01 00 01 41 00   <class-specific interface>
+  +046 len=6 type=0x24 06 24 02 01 01 00   <class-specific interface>
+  +04c len=6 type=0x24 06 24 02 02 02 00   <class-specific interface>
+  +052 len=9 type=0x24 09 24 03 02 03 01 01 01 00   <class-specific interface>
+  +05b len=9 type=0x24 09 24 03 01 04 01 02 01 00   <class-specific interface>
+  +064 len=9 type=0x05 09 05 04 02 00 02 00 00 00   <EP 0x04 OUT bulk  wMaxPacket=512 (mult 0) bInterval=0>
+  +06d len=5 type=0x25 05 25 01 01 01   <class-specific endpoint>
+  +072 len=9 type=0x05 09 05 85 02 00 02 00 00 00   <EP 0x85 IN bulk  wMaxPacket=512 (mult 0) bInterval=0>
+  +07b len=5 type=0x25 05 25 01 01 04   <class-specific endpoint>
+  +080 len=9 type=0x04 09 04 03 00 02 03 00 00 06   <INTERFACE #3 alt 0 eps=2 class=03/00/00>
+  +089 len=9 type=0x21 09 21 11 01 00 01 22 34 00   <HID descriptor, report len 52>
+  +092 len=7 type=0x05 07 05 06 03 20 00 05   <EP 0x06 OUT intr  wMaxPacket=32 (mult 0) bInterval=5>
+  +099 len=7 type=0x05 07 05 87 03 10 00 04   <EP 0x87 IN intr  wMaxPacket=16 (mult 0) bInterval=4>

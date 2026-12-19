@@ -1,0 +1,29 @@
+Downloads (fetched 2026-11-29 from AlphaTheta support CDN):
+https://downloads.support.alphatheta.com/firmwares/dj-mixers/DJM-T1/updtDJM-T1_3_00.zip   (Windows updater v3.00)
+https://downloads.support.alphatheta.com/firmwares/dj-mixers/DJM-T1/updtDJMT1300dmg.zip     (Mac updater v3.00)
+https://downloads.support.alphatheta.com/firmwares/dj-mixers/DJM-T1/DJM-T1-Windows-Firmware-Change-History-Ver300-en.pdf
+https://downloads.support.alphatheta.com/firmwares/dj-mixers/DJM-T1/DJM-T1_Update_manual_of_the_firmware_E.pdf
+https://downloads.support.alphatheta.com/firmwares/dj-mixers/DJM-T1/DJMT1Ver30SetupGuidev100E.pdf
+https://downloads.support.alphatheta.com/drivers/dj-mixers/DJM-T1/DJMT11510exe.zip          (Windows driver 1.510)
+Article pages: https://support.alphatheta.com/en-US/articles/22713335413401 (Win FW), /22713130968601 (Mac FW), /22713788402073 (Win driver)
+Old Pioneer JP page (v2.00 history): https://jpn.pioneer/ja/support/download/dj-e/djm-t1/firm.html
+Service manual partial (exploded views/parts only, 8 pages): https://instrumentalparts.com/content/pdf/DJM-T.pdf
+Full RRV4196 (not obtained; Cloudflare Turnstile / paid): https://elektrotanya.com/pioneer_djm-t1_rrv4196_sm.pdf/download.html , https://www.service-manual.pro/?download=52610-pioneer-djm-t1-service-manual
+Operating manual pages: https://www.manualsdir.com/manuals/486540/pioneer-djm-t1.html?page=17 /19 /31 /32
+Renesas manuals: SH7203 R01UH0458EJ0400 https://www.renesas.com/en/document/mah/sh7203-group-users-manual-hardware ; SH7263 https://www.renesas.com/en/document/mah/sh7263-group-users-manual-hardware ;
+  SH7216 https://www.renesas.com/en/document/mah/sh7214-group-sh7216-group-users-manual-hardware ; SH7264 https://www.renesas.com/en/document/mah/sh7262-group-sh7264-group-users-manual-hardware ;
+  SH7269 https://www.renesas.com/en/document/mah/sh7268-group-sh7269-group-users-manual-hardware ; SH7266 https://www.renesas.com/en/document/mah/sh7266-group-sh7267-group-users-manual-hardware
+Microsoft usbaudio2.sys: https://learn.microsoft.com/en-us/windows-hardware/drivers/audio/usb-2-0-audio-drivers
+Third-party Linux driver: https://github.com/tek-cat/djm-t1-linux (docs mirrored in evidence/djm-t1-linux/)
+Ghidra SuperH ldefs (SH-2A present): https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/master/Ghidra/Processors/SuperH/data/languages/superh.ldefs
+
+SHA-256:
+780f4845e35e616788c19153bf696a18dc135f9dc2e4655070fd2b669428bb0f  dl/DJMT11510exe.zip
+742d86ae31b57f3fea43d13be5449b5c32fd1ef1882d901a194cd0141af81e6b  dl/updtDJM-T1_3_00.zip
+50d1c0b403bd22a18e592b04a9ccc14d1b8d75a7bd5e4ad26fe424faebb04ef2  dl/updtDJMT1300dmg.zip
+48895d66d67ef109e46c4c42ac07bb1097881a81080648e4c18b00d71441e7b2  dl/win/x/DJMT1MAIN.UPD
+333de7e354d32e072e62f0f500bd9e0716c499b03f5ceb87a8169b50c676befa  dl/win/x/DJMT1UpdateProgram.exe
+d0e063dbce078c9b9fd65eed6a55647e647669365d977ae055cbd882f32a9f00  dl/win/x/pcupdate.dll
+48895d66d67ef109e46c4c42ac07bb1097881a81080648e4c18b00d71441e7b2  dl/mac/x/updtDJM-T1_3_00/updtDJM-T1_3_00.app/Contents/MacOS/DJMT1MAIN.UPD
+2867aed911f3141437e720629cca240db1049a2c2a77841f64b7d9f4a24ec177  dl/mac/x/updtDJM-T1_3_00/updtDJM-T1_3_00.app/Contents/MacOS/DJMUpdateProgram
+26a8e05299802ed34e5c84b1b5be9abca321d1ecf15617aa4388ea89db177958  fw/DJMT1MAIN_v300_flash.bin

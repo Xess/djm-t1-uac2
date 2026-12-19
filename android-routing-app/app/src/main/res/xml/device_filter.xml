@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launch the app when a Pioneer DJ / AlphaTheta (0x2B73) or Pioneer Corp (0x08E4) USB device is attached.
+     Vendor IDs are decimal here: 0x2B73 = 11123, 0x08E4 = 2276. Model-level filtering happens in the app. -->
+<resources>
+    <usb-device vendor-id="11123" />
+    <usb-device vendor-id="2276" />
+</resources>

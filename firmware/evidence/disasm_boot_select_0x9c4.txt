@@ -1,0 +1,90 @@
+0009c4: mov      #-4,r2
+0009c6: movi20   #6445,r0   ; =0x0000192d
+0009ca: mov.w    r0,@(12,r5)
+0009cc: mov.w    @(8,r5),r0
+0009ce: and      r2,r0
+0009d0: add      #-61,r2
+0009d2: or       #3,r0
+0009d4: mov.w    r0,@(8,r5)
+0009d6: mov.w    @(8,r5),r0
+0009d8: and      r2,r0
+0009da: mov.w    r0,@(8,r5)
+0009dc: mov      r7,r0
+0009de: mov.w    r0,@(10,r5)
+0009e0: mov.w    @r5,r0
+0009e2: bset     #1,r0
+0009e4: mov.w    r0,@r5
+0009e6: nop      
+0009e8: nop      
+0009ea: nop      
+0009ec: nop      
+0009ee: nop      
+0009f0: nop      
+0009f2: nop      
+0009f4: nop      
+0009f6: nop      
+0009f8: nop      
+0009fa: nop      
+0009fc: nop      
+0009fe: nop      
+000a00: nop      
+000a02: nop      
+000a04: nop      
+000a06: nop      
+000a08: nop      
+000a0a: nop      
+000a0c: nop      
+000a0e: mov.w    @(8,r5),r0
+000a10: tst      #128,r0
+000a12: subc     r2,r2
+000a14: add      #1,r2
+000a16: extu.w   r2,r2
+000a18: tst      r2,r2
+000a1a: bt       0x9fa
+000a1c: bset.b   #2,@(130,r1)
+000a20: bsr      0xa7c
+000a22: nop      
+000a24: mov.l    0xca4,r1   ; =0x20002000
+000a26: jsr/n    @r1
+000a28: mov.w    @r14,r4
+000a2a: mov      #0,r7
+000a2c: movi20   #75768,r0   ; =0x000127f8
+000a30: mov.w    r4,@r15
+000a32: bsr      0xb44
+000a34: mov.w    r7,@(r0,r13)
+000a36: mov.l    r0,@(4,r15)
+000a38: mov.l    0xca8,r5   ; =0x20004000
+000a3a: jsr      @r5
+000a3c: mov.l    @(4,r15),r4
+000a3e: mov.l    0xcac,r7   ; =0x0c002010
+000a40: mov      #16,r6
+000a42: sub      r6,r7
+000a44: ldc      r7,vbr
+000a46: movi20   #790528,r6   ; =0xfffc1000
+000a4a: movi20   #2312,r13   ; =0x00000908
+000a4e: mov.l    r13,@r6
+000a50: mov      #-16,r4
+000a52: extu.b   r4,r4
+000a54: mov.l    @r6,r14
+000a56: mov.l    r14,@(8,r15)
+000a58: ldc      r4,sr
+000a5a: movi20   #919552,r5   ; =0xfffe0800
+000a5e: mov      #4,r2
+000a60: movi20   #16383,r1   ; =0x00003fff
+000a64: mov.w    @(14,r5),r0
+000a66: shll16   r2
+000a68: .word 0x426a
+000a6a: and      r1,r0
+000a6c: add      #1,r1
+000a6e: or       r1,r0
+000a70: mov.w    r0,@(14,r5)
+000a72: mov.l    0xcb0,r2   ; =0x0c000000
+000a74: jsr      @r2
+000a76: mov.l    @(4,r15),r4
+000a78: rts      
+000a7a: add      #12,r15
+000a7c: add      #-4,r15
+000a7e: movi20   #966656,r4   ; =0xfffec000
+000a82: mov      #-3,r1
+000a84: movi20   #6445,r0   ; =0x0000192d
+000a88: mov.w    @r4,r5

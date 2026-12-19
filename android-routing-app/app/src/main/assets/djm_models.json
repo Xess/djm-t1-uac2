@@ -1,0 +1,1444 @@
+{
+ "source": {
+  "file": "sound/usb/mixer_quirks.c",
+  "repo": "torvalds/linux",
+  "commit": "a68a688ce220f1b359bec53fa38d1504314dc70f",
+  "url": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c"
+ },
+ "request": {
+  "bmRequestType": 64,
+  "bRequest": 3,
+  "note": "USB_DIR_OUT|USB_TYPE_VENDOR|USB_RECIP_DEVICE, USB_REQ_SET_FEATURE; wValue=option, wIndex=control; no data stage. Write-only: the kernel never reads state back.",
+  "source": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4332-L4350"
+ },
+ "labels": {
+  "captureCommon": {
+   "map": {
+    "0x00": "Control Tone LINE",
+    "0x01": "Control Tone CD/LINE",
+    "0x02": "Control Tone DIGITAL",
+    "0x03": "Control Tone PHONO",
+    "0x06": "Post Fader",
+    "0x07": "Cross Fader A",
+    "0x08": "Cross Fader B",
+    "0x09": "Mic",
+    "0x0a": "Rec Out",
+    "0x0e": "Rec Out without Mic",
+    "0x0d": "Aux",
+    "0x0f": "None",
+    "0x10": "FX SEND",
+    "0x31": "Pre Fader Ch1",
+    "0x32": "Pre Fader Ch2",
+    "0x33": "Pre Fader Ch3",
+    "0x34": "Pre Fader Ch4",
+    "0x11": "Post Fader Ch1",
+    "0x12": "Post Fader Ch2",
+    "0x13": "Post Fader Ch3",
+    "0x14": "Post Fader Ch4",
+    "0x21": "EXT1 SEND",
+    "0x22": "EXT2 SEND"
+   },
+   "source": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L3984-L4012"
+  },
+  "capture850": {
+   "map": {
+    "0x00": "Control Tone CD/LINE",
+    "0x01": "Control Tone LINE"
+   },
+   "source": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4016-L4023"
+  },
+  "levelCommon": {
+   "map": {
+    "0x0000": "-19dB",
+    "0x0100": "-15dB",
+    "0x0200": "-10dB",
+    "0x0300": "-5dB"
+   },
+   "source": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L3959-L3968"
+  },
+  "levelHigh": {
+   "map": {
+    "0x0000": "+15dB",
+    "0x0100": "+12dB",
+    "0x0200": "+9dB",
+    "0x0300": "+6dB",
+    "0x0400": "+3dB",
+    "0x0500": "0dB"
+   },
+   "source": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L3971-L3982"
+  },
+  "playback": {
+   "map": {
+    "0x00": "Ch1",
+    "0x01": "Ch2",
+    "0x04": "Aux"
+   },
+   "source": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4042-L4050"
+  },
+  "captureInferred": {
+   "map": {
+    "0x05": "Pre Fader"
+   },
+   "source": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L3885"
+  }
+ },
+ "devices": [
+  {
+   "model": "DJM-250MK2",
+   "vendorID": 11123,
+   "productID": 23,
+   "kernelKey": "250MK2",
+   "usbIdSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4582",
+   "controlsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4080-L4088",
+   "captureLabelSet": "common",
+   "levelLabelSet": "common",
+   "controls": [
+    {
+     "alsaName": "Master Input Level Capture Switch",
+     "options": [
+      0,
+      256,
+      512,
+      768
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32771,
+     "kind": "caplvl",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4063-L4064"
+    },
+    {
+     "alsaName": "Input 1 Capture Switch",
+     "options": [
+      259,
+      256,
+      262,
+      263,
+      264,
+      265,
+      269,
+      266
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4067-L4068"
+    },
+    {
+     "alsaName": "Input 2 Capture Switch",
+     "options": [
+      515,
+      512,
+      518,
+      519,
+      520,
+      521,
+      525,
+      522
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4070-L4071"
+    },
+    {
+     "alsaName": "Input 3 Capture Switch",
+     "options": [
+      778,
+      785,
+      786,
+      775,
+      776,
+      777,
+      781
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4073-L4074"
+    },
+    {
+     "alsaName": "Output 1 Playback Switch",
+     "options": [
+      256,
+      257,
+      260
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32790,
+     "kind": "pb",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4076"
+    },
+    {
+     "alsaName": "Output 2 Playback Switch",
+     "options": [
+      512,
+      513,
+      516
+     ],
+     "defaultIndex": 1,
+     "wIndex": 32790,
+     "kind": "pb",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4077"
+    },
+    {
+     "alsaName": "Output 3 Playback Switch",
+     "options": [
+      768,
+      769,
+      772
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32790,
+     "kind": "pb",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4078"
+    }
+   ],
+   "evidence": "verified",
+   "manualSource": null
+  },
+  {
+   "model": "DJM-450",
+   "vendorID": 11123,
+   "productID": 19,
+   "kernelKey": "450",
+   "usbIdSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4585",
+   "controlsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4104-L4112",
+   "captureLabelSet": "common",
+   "levelLabelSet": "common",
+   "controls": [
+    {
+     "alsaName": "Master Input Level Capture Switch",
+     "options": [
+      0,
+      256,
+      512,
+      768
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32771,
+     "kind": "caplvl",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4063-L4064"
+    },
+    {
+     "alsaName": "Input 1 Capture Switch",
+     "options": [
+      259,
+      256,
+      262,
+      263,
+      264,
+      265,
+      269,
+      266
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4091-L4092"
+    },
+    {
+     "alsaName": "Input 2 Capture Switch",
+     "options": [
+      515,
+      512,
+      518,
+      519,
+      520,
+      521,
+      525,
+      522
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4094-L4095"
+    },
+    {
+     "alsaName": "Input 3 Capture Switch",
+     "options": [
+      778,
+      785,
+      786,
+      775,
+      776,
+      777,
+      781
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4097-L4098"
+    },
+    {
+     "alsaName": "Output 1 Playback Switch",
+     "options": [
+      256,
+      257,
+      260
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32790,
+     "kind": "pb",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4100"
+    },
+    {
+     "alsaName": "Output 2 Playback Switch",
+     "options": [
+      512,
+      513,
+      516
+     ],
+     "defaultIndex": 1,
+     "wIndex": 32790,
+     "kind": "pb",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4101"
+    },
+    {
+     "alsaName": "Output 3 Playback Switch",
+     "options": [
+      768,
+      769,
+      772
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32790,
+     "kind": "pb",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4102"
+    }
+   ],
+   "evidence": "verified",
+   "manualSource": null
+  },
+  {
+   "model": "DJM-750",
+   "vendorID": 2276,
+   "productID": 383,
+   "kernelKey": "750",
+   "usbIdSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4588",
+   "controlsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4124-L4130",
+   "captureLabelSet": "common",
+   "levelLabelSet": "common",
+   "controls": [
+    {
+     "alsaName": "Master Input Level Capture Switch",
+     "options": [
+      0,
+      256,
+      512,
+      768
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32771,
+     "kind": "caplvl",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4063-L4064"
+    },
+    {
+     "alsaName": "Input 1 Capture Switch",
+     "options": [
+      257,
+      259,
+      262,
+      263,
+      264,
+      265,
+      266,
+      271
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4115-L4116"
+    },
+    {
+     "alsaName": "Input 2 Capture Switch",
+     "options": [
+      512,
+      513,
+      518,
+      519,
+      520,
+      521,
+      522,
+      527
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4117-L4118"
+    },
+    {
+     "alsaName": "Input 3 Capture Switch",
+     "options": [
+      768,
+      769,
+      774,
+      775,
+      776,
+      777,
+      778,
+      783
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4119-L4120"
+    },
+    {
+     "alsaName": "Input 4 Capture Switch",
+     "options": [
+      1025,
+      1027,
+      1030,
+      1031,
+      1032,
+      1033,
+      1034,
+      1039
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4121-L4122"
+    }
+   ],
+   "evidence": "verified",
+   "manualSource": null
+  },
+  {
+   "model": "DJM-750MK2",
+   "vendorID": 11123,
+   "productID": 27,
+   "kernelKey": "750MK2",
+   "usbIdSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4591",
+   "controlsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4187-L4197",
+   "captureLabelSet": "common",
+   "levelLabelSet": "common",
+   "controls": [
+    {
+     "alsaName": "Master Input Level Capture Switch",
+     "options": [
+      0,
+      256,
+      512,
+      768
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32771,
+     "kind": "caplvl",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4063-L4064"
+    },
+    {
+     "alsaName": "Input 1 Capture Switch",
+     "options": [
+      256,
+      258,
+      259,
+      262,
+      263,
+      264,
+      265,
+      266
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4172-L4173"
+    },
+    {
+     "alsaName": "Input 2 Capture Switch",
+     "options": [
+      512,
+      514,
+      515,
+      518,
+      519,
+      520,
+      521,
+      522
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4174-L4175"
+    },
+    {
+     "alsaName": "Input 3 Capture Switch",
+     "options": [
+      768,
+      770,
+      771,
+      774,
+      775,
+      776,
+      777,
+      778
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4176-L4177"
+    },
+    {
+     "alsaName": "Input 4 Capture Switch",
+     "options": [
+      1024,
+      1026,
+      1027,
+      1030,
+      1031,
+      1032,
+      1033,
+      1034
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4178-L4179"
+    },
+    {
+     "alsaName": "Input 5 Capture Switch",
+     "options": [
+      1287,
+      1288,
+      1289,
+      1290,
+      1297,
+      1298,
+      1299,
+      1300
+     ],
+     "defaultIndex": 3,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4180-L4181"
+    },
+    {
+     "alsaName": "Output 1 Playback Switch",
+     "options": [
+      256,
+      257,
+      260
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32790,
+     "kind": "pb",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4183"
+    },
+    {
+     "alsaName": "Output 2 Playback Switch",
+     "options": [
+      512,
+      513,
+      516
+     ],
+     "defaultIndex": 1,
+     "wIndex": 32790,
+     "kind": "pb",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4184"
+    },
+    {
+     "alsaName": "Output 3 Playback Switch",
+     "options": [
+      768,
+      769,
+      772
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32790,
+     "kind": "pb",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4185"
+    }
+   ],
+   "evidence": "verified",
+   "manualSource": null
+  },
+  {
+   "model": "DJM-850",
+   "vendorID": 2276,
+   "productID": 355,
+   "kernelKey": "850",
+   "usbIdSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4594",
+   "controlsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4142-L4148",
+   "captureLabelSet": "850",
+   "levelLabelSet": "common",
+   "controls": [
+    {
+     "alsaName": "Master Input Level Capture Switch",
+     "options": [
+      0,
+      256,
+      512,
+      768
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32771,
+     "kind": "caplvl",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4063-L4064"
+    },
+    {
+     "alsaName": "Input 1 Capture Switch",
+     "options": [
+      256,
+      259,
+      262,
+      263,
+      264,
+      265,
+      266,
+      271
+     ],
+     "defaultIndex": 1,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4133-L4134"
+    },
+    {
+     "alsaName": "Input 2 Capture Switch",
+     "options": [
+      512,
+      513,
+      518,
+      519,
+      520,
+      521,
+      522,
+      527
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4135-L4136"
+    },
+    {
+     "alsaName": "Input 3 Capture Switch",
+     "options": [
+      768,
+      769,
+      774,
+      775,
+      776,
+      777,
+      778,
+      783
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4137-L4138"
+    },
+    {
+     "alsaName": "Input 4 Capture Switch",
+     "options": [
+      1024,
+      1027,
+      1030,
+      1031,
+      1032,
+      1033,
+      1034,
+      1039
+     ],
+     "defaultIndex": 1,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4139-L4140"
+    }
+   ],
+   "evidence": "verified",
+   "manualSource": null
+  },
+  {
+   "model": "DJM-900NXS2",
+   "vendorID": 11123,
+   "productID": 10,
+   "kernelKey": "900NXS2",
+   "usbIdSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4597",
+   "controlsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4162-L4169",
+   "captureLabelSet": "common",
+   "levelLabelSet": "common",
+   "controls": [
+    {
+     "alsaName": "Master Input Level Capture Switch",
+     "options": [
+      0,
+      256,
+      512,
+      768
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32771,
+     "kind": "caplvl",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4063-L4064"
+    },
+    {
+     "alsaName": "Input 1 Capture Switch",
+     "options": [
+      256,
+      258,
+      259,
+      262,
+      263,
+      264,
+      265,
+      266
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4151-L4152"
+    },
+    {
+     "alsaName": "Input 2 Capture Switch",
+     "options": [
+      512,
+      514,
+      515,
+      518,
+      519,
+      520,
+      521,
+      522
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4153-L4154"
+    },
+    {
+     "alsaName": "Input 3 Capture Switch",
+     "options": [
+      768,
+      770,
+      771,
+      774,
+      775,
+      776,
+      777,
+      778
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4155-L4156"
+    },
+    {
+     "alsaName": "Input 4 Capture Switch",
+     "options": [
+      1024,
+      1026,
+      1027,
+      1030,
+      1031,
+      1032,
+      1033,
+      1034
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4157-L4158"
+    },
+    {
+     "alsaName": "Input 5 Capture Switch",
+     "options": [
+      1287,
+      1288,
+      1289,
+      1290,
+      1297,
+      1298,
+      1299,
+      1300
+     ],
+     "defaultIndex": 3,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4159-L4160"
+    }
+   ],
+   "evidence": "verified",
+   "usbPorts": "Two USB ports (USB A / USB B).",
+   "fixedSends": [],
+   "labelOverrides": {},
+   "controlNames": {
+    "5": "MIX (USB 9/10)"
+   },
+   "manualSource": null
+  },
+  {
+   "model": "DJM-A9",
+   "vendorID": 11123,
+   "productID": 60,
+   "kernelKey": "A9",
+   "usbIdSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4600",
+   "controlsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4214-L4221",
+   "captureLabelSet": "common",
+   "levelLabelSet": "high",
+   "controls": [
+    {
+     "alsaName": "Master Input Level Capture Switch",
+     "options": [
+      0,
+      256,
+      512,
+      768,
+      1024,
+      1280
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32771,
+     "kind": "caplvl",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4200-L4201"
+    },
+    {
+     "alsaName": "Master Input Capture Switch",
+     "options": [
+      263,
+      264,
+      265,
+      266,
+      270,
+      273,
+      274,
+      275,
+      276,
+      305,
+      306,
+      307,
+      308
+     ],
+     "defaultIndex": 3,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4202-L4204"
+    },
+    {
+     "alsaName": "Input 1 Capture Switch",
+     "options": [
+      513,
+      514,
+      515,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522,
+      526
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4205-L4206"
+    },
+    {
+     "alsaName": "Input 2 Capture Switch",
+     "options": [
+      769,
+      770,
+      771,
+      773,
+      774,
+      775,
+      776,
+      777,
+      778,
+      782
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4207-L4208"
+    },
+    {
+     "alsaName": "Input 3 Capture Switch",
+     "options": [
+      1025,
+      1026,
+      1027,
+      1029,
+      1030,
+      1031,
+      1032,
+      1033,
+      1034,
+      1038
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4209-L4210"
+    },
+    {
+     "alsaName": "Input 4 Capture Switch",
+     "options": [
+      1281,
+      1282,
+      1283,
+      1285,
+      1286,
+      1287,
+      1288,
+      1289,
+      1290,
+      1294
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4211-L4212"
+    }
+   ],
+   "evidence": "verified",
+   "usbPorts": "USB A and USB B sections, each with one Type-B and one Type-C port; only one port per section is active (first connected wins). Mobile devices must NOT use these ports; they use the MULTI I/O mobile-device USB terminal instead.",
+   "fixedSends": [
+    "USB 11/12: FX SEND (for rekordbox)"
+   ],
+   "labelOverrides": {
+    "0x01": "Control Tone LINE",
+    "0x05": "Pre CH Fader",
+    "0x0a": "MIX (REC OUT with MIC)",
+    "0x0e": "MIX (REC OUT without MIC)"
+   },
+   "controlNames": {
+    "1": "USB 1/2",
+    "2": "CH1 (USB 3/4)",
+    "3": "CH2 (USB 5/6)",
+    "4": "CH3 (USB 7/8)",
+    "5": "CH4 (USB 9/10)"
+   },
+   "manualSource": "https://downloads.support.alphatheta.com/manuals/dj-mixers/DJM-A9/DJM-A9_DRI1785B_manual.pdf (p.15-19 Setting Utility, DJM-A9 Audio Output pull-down list; p.22 USB ports; p.44 MULTI I/O mobile device terminal)"
+  },
+  {
+   "model": "DJM-V10",
+   "vendorID": 11123,
+   "productID": 52,
+   "kernelKey": "V10",
+   "usbIdSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4603",
+   "controlsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4262-L4271",
+   "captureLabelSet": "common",
+   "levelLabelSet": "high",
+   "controls": [
+    {
+     "alsaName": "Master Input Level Capture Switch",
+     "options": [
+      0,
+      256,
+      512,
+      768,
+      1024,
+      1280
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32771,
+     "kind": "caplvl",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4224-L4226"
+    },
+    {
+     "alsaName": "Input 1 Capture Switch",
+     "options": [
+      259,
+      256,
+      258,
+      262,
+      272,
+      263,
+      264,
+      265,
+      266,
+      289,
+      290
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4228-L4232"
+    },
+    {
+     "alsaName": "Input 2 Capture Switch",
+     "options": [
+      512,
+      514,
+      518,
+      528,
+      519,
+      520,
+      521,
+      522,
+      545,
+      546
+     ],
+     "defaultIndex": 2,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4234-L4237"
+    },
+    {
+     "alsaName": "Input 3 Capture Switch",
+     "options": [
+      771,
+      768,
+      770,
+      774,
+      784,
+      775,
+      776,
+      777,
+      778,
+      801,
+      802
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4239-L4243"
+    },
+    {
+     "alsaName": "Input 4 Capture Switch",
+     "options": [
+      1027,
+      1024,
+      1026,
+      1030,
+      1040,
+      1031,
+      1032,
+      1033,
+      1034,
+      1057,
+      1058
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4245-L4249"
+    },
+    {
+     "alsaName": "Input 5 Capture Switch",
+     "options": [
+      1280,
+      1282,
+      1286,
+      1296,
+      1287,
+      1288,
+      1289,
+      1290,
+      1313,
+      1314
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4251-L4254"
+    },
+    {
+     "alsaName": "Input 6 Capture Switch",
+     "options": [
+      1539,
+      1536,
+      1538,
+      1542,
+      1552,
+      1543,
+      1544,
+      1545,
+      1546,
+      1569,
+      1570
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4256-L4260"
+    }
+   ],
+   "evidence": "verified",
+   "usbPorts": "Two USB ports (USB A / USB B).",
+   "fixedSends": [],
+   "labelOverrides": {},
+   "controlNames": {},
+   "manualSource": null
+  },
+  {
+   "model": "DJM-S11",
+   "vendorID": 11123,
+   "productID": 55,
+   "kernelKey": "S11",
+   "usbIdSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4606",
+   "controlsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4281-L4286",
+   "captureLabelSet": "common",
+   "levelLabelSet": "common",
+   "controls": [
+    {
+     "alsaName": "Master Input Level Capture Switch",
+     "options": [
+      0,
+      256,
+      512,
+      768
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32771,
+     "kind": "caplvl",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4063-L4064"
+    },
+    {
+     "alsaName": "Input 1 Capture Switch",
+     "options": [
+      256,
+      259,
+      262,
+      263,
+      264,
+      265,
+      269
+     ],
+     "defaultIndex": 1,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4274-L4275"
+    },
+    {
+     "alsaName": "Input 2 Capture Switch",
+     "options": [
+      512,
+      515,
+      518,
+      519,
+      520,
+      521,
+      525
+     ],
+     "defaultIndex": 1,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4276-L4277"
+    },
+    {
+     "alsaName": "Input 3 Capture Switch",
+     "options": [
+      775,
+      776,
+      777,
+      778,
+      781,
+      785,
+      786
+     ],
+     "defaultIndex": 3,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4278-L4279"
+    }
+   ],
+   "evidence": "verified",
+   "usbPorts": "Two USB ports (two PC/Mac at once). Interfaces (Linux quirk): 0 vendor control, 1 playback 14ch EP 0x01, 2 capture 10ch EP 0x82, 3 Audio Control (unknown), 4 MIDI, 5 HID.",
+   "fixedSends": [
+    "CH4 (USB 7/8): FX SEND",
+    "CH5 (USB 9/10): FX SEND"
+   ],
+   "labelOverrides": {
+    "0x0a": "MIX (REC OUT)"
+   },
+   "controlNames": {
+    "1": "CH1 (USB 1/2)",
+    "2": "CH2 (USB 3/4)",
+    "3": "CH3 (USB 5/6)"
+   },
+   "manualSource": "https://downloads.support.alphatheta.com/manuals/dj-mixers/DJM-S11/DJM-S11_DRI1653B_manual.pdf (p.25 Audio Output pull-down list)"
+  },
+  {
+   "model": "DJM-S7",
+   "vendorID": 11123,
+   "productID": 57,
+   "kernelKey": null,
+   "usbIdSource": "https://manuals.plus/devices/usb/2b73 (USB ID catalog for vendor 2B73)",
+   "controlsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4281-L4286",
+   "captureLabelSet": "common",
+   "levelLabelSet": "common",
+   "controls": [
+    {
+     "alsaName": "Master Input Level Capture Switch",
+     "options": [
+      0,
+      256,
+      512,
+      768
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32771,
+     "kind": "caplvl",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4063-L4064"
+    },
+    {
+     "alsaName": "Input 1 Capture Switch",
+     "options": [
+      256,
+      259,
+      262,
+      263,
+      264,
+      265,
+      269
+     ],
+     "defaultIndex": 1,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4274-L4275"
+    },
+    {
+     "alsaName": "Input 2 Capture Switch",
+     "options": [
+      512,
+      515,
+      518,
+      519,
+      520,
+      521,
+      525
+     ],
+     "defaultIndex": 1,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4276-L4277"
+    },
+    {
+     "alsaName": "Input 3 Capture Switch",
+     "options": [
+      775,
+      776,
+      777,
+      778,
+      781,
+      785,
+      786
+     ],
+     "defaultIndex": 3,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4278-L4279"
+    }
+   ],
+   "evidence": "inferred",
+   "usbPorts": "Two USB ports (manual: 'To connect 2 devices to the unit, use an additional cable').",
+   "fixedSends": [
+    "CH4 (USB 7/8): FX SEND",
+    "CH5 (USB 9/10): FX SEND"
+   ],
+   "labelOverrides": {
+    "0x0a": "MIX (REC OUT)"
+   },
+   "controlNames": {
+    "1": "CH1 (USB 1/2)",
+    "2": "CH2 (USB 3/4)",
+    "3": "CH3 (USB 5/6)"
+   },
+   "manualSource": "https://downloads.support.alphatheta.com/manuals/dj-mixers/DJM-S7/DJM-S7_DRI1682B_manual.pdf (p.21 Audio Output pull-down list)",
+   "why": "DJM-S7 manual p.21 Audio Output pull-down list is option-for-option identical to the DJM-S11 list (whose wire codes are in Linux). PID 2B73:0039 from the USB ID catalog. Codes never captured from a real DJM-S7."
+  },
+  {
+   "model": "DJM-S9",
+   "vendorID": 11123,
+   "productID": 11,
+   "kernelKey": null,
+   "usbIdSource": "https://manuals.plus/devices/usb/2b73 (USB ID catalog for vendor 2B73)",
+   "controlsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4281-L4286",
+   "captureLabelSet": "common",
+   "levelLabelSet": "common",
+   "controls": [
+    {
+     "alsaName": "Master Input Level Capture Switch",
+     "options": [
+      0,
+      256,
+      512,
+      768
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32771,
+     "kind": "caplvl",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4063-L4064"
+    },
+    {
+     "alsaName": "Input 1 Capture Switch",
+     "options": [
+      256,
+      259,
+      262,
+      263,
+      264,
+      265,
+      269
+     ],
+     "defaultIndex": 1,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4274-L4275"
+    },
+    {
+     "alsaName": "Input 2 Capture Switch",
+     "options": [
+      512,
+      515,
+      518,
+      519,
+      520,
+      521,
+      525
+     ],
+     "defaultIndex": 1,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4276-L4277"
+    },
+    {
+     "alsaName": "Input 3 Capture Switch",
+     "options": [
+      775,
+      776,
+      777,
+      778,
+      781,
+      785,
+      786
+     ],
+     "defaultIndex": 3,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "https://github.com/torvalds/linux/blob/a68a688ce220f1b359bec53fa38d1504314dc70f/sound/usb/mixer_quirks.c#L4278-L4279"
+    }
+   ],
+   "evidence": "inferred",
+   "usbPorts": "Two USB ports (USB A / USB B).",
+   "fixedSends": [
+    "CH4: FX SEND"
+   ],
+   "labelOverrides": {
+    "0x00": "Control Tone CD/LINE",
+    "0x0a": "MIX (REC OUT)"
+   },
+   "controlNames": {
+    "1": "CH1",
+    "2": "CH2",
+    "3": "CH3"
+   },
+   "manualSource": "https://downloads.support.alphatheta.com/manuals/dj-mixers/DJM-S9/DJM-S9_DRI1305A_manual.pdf (Setting Utility, Mixer Audio Output list)",
+   "why": "DJM-S9 manual list matches DJM-S11 except it says 'Control Tone CD/LINE' instead of LINE. We keep the S11 code 0x00 for that entry and only relabel it; whether the S9 expects 0x00 or 0x01 is UNKNOWN. PID 2B73:000B from the USB ID catalog."
+  },
+  {
+   "model": "DJM-T1",
+   "vendorID": 2276,
+   "productID": 350,
+   "kernelKey": null,
+   "usbIdSource": "DJM-T1 USB descriptors, 08E4:015E (Pioneer Corp. \"PIONEER DJM-T1\")",
+   "controlsSource": "DJM-T1 v3.00 SH-2A firmware, vendor request handler FUN_0c06c2e4 @ 0x0C06C2E4 (flash 0x6C2E4)",
+   "captureLabelSet": "common",
+   "levelLabelSet": "common",
+   "controls": [
+    {
+     "alsaName": "Master Input Level Capture Switch",
+     "options": [
+      0,
+      256,
+      512,
+      768
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32771,
+     "kind": "caplvl",
+     "optionsSource": "DJM-T1 v3.00 SH-2A firmware, vendor request handler FUN_0c06c2e4 @ 0x0C06C2E4 (flash 0x6C2E4)"
+    },
+    {
+     "alsaName": "Input 1 Capture Switch",
+     "options": [
+      4352,
+      4355
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "DJM-T1 v3.00 SH-2A firmware, vendor request handler FUN_0c06c2e4 @ 0x0C06C2E4 (flash 0x6C2E4)",
+     "usbPair": 1
+    },
+    {
+     "alsaName": "Input 2 Capture Switch",
+     "options": [
+      8704,
+      8707
+     ],
+     "defaultIndex": 0,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "DJM-T1 v3.00 SH-2A firmware, vendor request handler FUN_0c06c2e4 @ 0x0C06C2E4 (flash 0x6C2E4)",
+     "usbPair": 2
+    },
+    {
+     "alsaName": "Input 3 Capture Switch",
+     "options": [
+      4870,
+      8966,
+      775,
+      776,
+      777,
+      778
+     ],
+     "defaultIndex": 5,
+     "wIndex": 32770,
+     "kind": "cap",
+     "optionsSource": "DJM-T1 v3.00 SH-2A firmware, vendor request handler FUN_0c06c2e4 @ 0x0C06C2E4 (flash 0x6C2E4)",
+     "usbPair": 3
+    }
+   ],
+   "evidence": "verified",
+   "usbPorts": "One USB port.",
+   "fixedSends": [],
+   "labelOverrides": {
+    "0x00": "Control Tone CD/LINE",
+    "0x03": "Control Tone PHONO",
+    "0x09": "MIC/AUX",
+    "0x0a": "REC OUT",
+    "0x1306": "CH1 Post-Fader",
+    "0x2306": "CH2 Post-Fader"
+   },
+   "controlNames": {
+    "1": "CH1 (USB 1/2)",
+    "2": "CH2 (USB 3/4)",
+    "3": "MIX (USB 5/6)"
+   },
+   "manualSource": null,
+   "why": "Verified from the DJM-T1 v3.00 firmware disassembly (FUN_0c06c2e4), not the Linux driver. USB returns are selected with the physical CH1/CH2 input switches on the top panel, so there is no USB return setting."
+  }
+ ],
+ "missingEvidence": [
+  {
+   "model": "DJM-S5",
+   "productID": null,
+   "what": "Manual gives the Setting Utility layout (USB 1/2 MIX list; USB 3/4 CH1; USB 5/6 CH2; USB 7/8 & 9/10 FX SEND) but no wire codes, and no USB PID found. Its 'CH1 Control Tone' entry has no equivalent in any Linux table."
+  },
+  {
+   "model": "DJM-S3",
+   "productID": 31,
+   "what": "PID 2B73:001F from the USB ID catalog only. No routing codes or Setting Utility list found."
+  },
+  {
+   "model": "DJM-V5",
+   "productID": null,
+   "what": "No routing codes or PID found."
+  },
+  {
+   "model": "DJM-A7",
+   "productID": null,
+   "what": "No routing codes or PID found."
+  }
+ ],
+ "overlaySources": {
+  "A9_manual": "https://downloads.support.alphatheta.com/manuals/dj-mixers/DJM-A9/DJM-A9_DRI1785B_manual.pdf (p.15-19 Setting Utility, DJM-A9 Audio Output pull-down list; p.22 USB ports; p.44 MULTI I/O mobile device terminal)",
+  "S11_manual": "https://downloads.support.alphatheta.com/manuals/dj-mixers/DJM-S11/DJM-S11_DRI1653B_manual.pdf (p.25 Audio Output pull-down list)",
+  "S11_patch": "https://patchew.org/linux/20260625115340.823184-1-beffa@fbengineering.ch/ ([PATCH v2] ALSA: usb-audio: Add support for Pioneer DJ DJM-S11, Federico Beffa)",
+  "S11_mac_driver": "https://support.alphatheta.com/en-US/articles/4405086081177 (DJM-S11 Setting Utility for Mac: 'Mac OS standard audio driver will be automatically installed')",
+  "S7_manual": "https://downloads.support.alphatheta.com/manuals/dj-mixers/DJM-S7/DJM-S7_DRI1682B_manual.pdf (p.21 Audio Output pull-down list)",
+  "S9_manual": "https://downloads.support.alphatheta.com/manuals/dj-mixers/DJM-S9/DJM-S9_DRI1305A_manual.pdf (Setting Utility, Mixer Audio Output list)",
+  "usb_ids": "https://manuals.plus/devices/usb/2b73 (USB ID catalog for vendor 2B73)"
+ }
+}

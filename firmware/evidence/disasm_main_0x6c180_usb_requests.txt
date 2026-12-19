@@ -1,0 +1,210 @@
+06c180: cmp/eq   #3,r0
+06c182: bf       0x6c18a
+06c184: mov.l    0x6c34c,r2   ; =0xfff81e20
+06c186: jmp      @r2
+06c188: mov      #0,r4
+06c18a: rts/n    
+06c18c: rts/n    
+06c18e: extu.w   r4,r0
+06c190: cmp/eq   #34,r0
+06c192: bf/s     0x6c1d6
+06c194: mov      r6,r1
+06c196: extu.w   r7,r0
+06c198: cmp/eq   #1,r0
+06c19a: movt     r6
+06c19c: mov      #-126,r4
+06c19e: extu.b   r4,r4
+06c1a0: cmp/eq   r4,r0
+06c1a2: movt     r2
+06c1a4: or       r2,r6
+06c1a6: tst      r6,r6
+06c1a8: bt       0x6c1d6
+06c1aa: extu.w   r5,r0
+06c1ac: cmp/eq   #1,r0
+06c1ae: bf       0x6c1d6
+06c1b0: mov      #1,r6
+06c1b2: extu.w   r1,r2
+06c1b4: shll8    r6
+06c1b6: cmp/eq   r6,r2
+06c1b8: bf       0x6c1d6
+06c1ba: mov.l    0x6c350,r4   ; =0x0c0cffa4
+06c1bc: movu.b   @(1,r4),r0
+06c1c0: movu.b   @(0,r4),r5
+06c1c4: shll8    r0
+06c1c6: or       r0,r5
+06c1c8: movi20   #48000,r2   ; =0x0000bb80
+06c1cc: cmp/eq   r2,r5
+06c1ce: bf       0x6c1d6
+06c1d0: mov.l    0x6c358,r2   ; =0xfff81ce4
+06c1d2: jmp      @r2
+06c1d4: mov      #0,r4
+06c1d6: rts/n    
+06c1d8: rts/n    
+06c1da: movmu.l  r13,@-r15
+06c1dc: add      #-8,r15
+06c1de: mov      #1,r1
+06c1e0: mov.l    @(20,r15),r13
+06c1e2: mov.l    0x6c35c,r2   ; =0x0c090e38
+06c1e4: mov.b    r1,@r2
+06c1e6: extu.w   r4,r2
+06c1e8: mov      #-64,r4
+06c1ea: mov      #0,r0
+06c1ec: extu.b   r4,r4
+06c1ee: mov.b    r0,@r15
+06c1f0: cmp/eq   r4,r2
+06c1f2: extu.w   r5,r5
+06c1f4: mov      r6,r14
+06c1f6: mov.b    r0,@(1,r15)
+06c1f8: mov.b    r0,@(2,r15)
+06c1fa: mov.b    r0,@(4,r15)
+06c1fc: bf/s     0x6c2d6
+06c1fe: mov.b    r0,@(5,r15)
+06c200: tst      r5,r5
+06c202: bf       0x6c2d6
+06c204: extu.w   r7,r2
+06c206: movi20   #32770,r6   ; =0x00008002
+06c20a: cmp/eq   r6,r2
+06c20c: bf       0x6c2d6
+06c20e: mov.l    0x6c360,r2   ; =0xfff84cc0
+06c210: jsr/n    @r2
+06c212: extu.w   r0,r0
+06c214: cmp/eq   #1,r0
+06c216: bt       0x6c224
+06c218: tst      r0,r0
+06c21a: bt       0x6c22c
+06c21c: cmp/eq   #2,r0
+06c21e: bt       0x6c234
+06c220: bra      0x6c23c
+06c222: nop      
+06c224: movrt    r0
+06c226: mov.l    0x6c364,r6   ; =0xfff8c135
+06c228: bra      0x6c242
+06c22a: mov.b    r0,@r6
+06c22c: movt     r0
+06c22e: mov.l    0x6c364,r6   ; =0xfff8c135
+06c230: bra      0x6c242
+06c232: mov.b    r0,@r6
+06c234: mov      #2,r0
+06c236: mov.l    0x6c364,r6   ; =0xfff8c135
+06c238: bra      0x6c242
+06c23a: mov.b    r0,@r6
+06c23c: mov.l    0x6c34c,r2   ; =0xfff81e20
+06c23e: jsr      @r2
+06c240: mov      #0,r4
+06c242: mov.l    0x6c368,r2   ; =0xfff84cc8
+06c244: jsr/n    @r2
+06c246: extu.w   r0,r0
+06c248: cmp/eq   #1,r0
+06c24a: bt       0x6c258
+06c24c: tst      r0,r0
+06c24e: bt       0x6c260
+06c250: cmp/eq   #2,r0
+06c252: bt       0x6c268
+06c254: bra      0x6c270
+06c256: nop      
+06c258: movrt    r0
+06c25a: mov.l    0x6c36c,r6   ; =0xfff8c136
+06c25c: bra      0x6c276
+06c25e: mov.b    r0,@r6
+06c260: movt     r0
+06c262: mov.l    0x6c36c,r6   ; =0xfff8c136
+06c264: bra      0x6c276
+06c266: mov.b    r0,@r6
+06c268: mov      #2,r0
+06c26a: mov.l    0x6c36c,r6   ; =0xfff8c136
+06c26c: bra      0x6c276
+06c26e: mov.b    r0,@r6
+06c270: mov.l    0x6c34c,r2   ; =0xfff81e20
+06c272: jsr      @r2
+06c274: mov      #0,r4
+06c276: extu.w   r14,r2
+06c278: mov      r2,r0
+06c27a: cmp/eq   #1,r0
+06c27c: bf       0x6c28e
+06c27e: extu.w   r13,r0
+06c280: cmp/eq   #2,r0
+06c282: bf       0x6c28e
+06c284: mov      #1,r0
+06c286: mov.l    0x6c364,r6   ; =0xfff8c135
+06c288: mov.b    r0,@(4,r15)
+06c28a: bra      0x6c2a2
+06c28c: mov.b    @r6,r0
+06c28e: mov      r2,r0
+06c290: cmp/eq   #2,r0
+06c292: bf       0x6c2b2
+06c294: extu.w   r13,r0
+06c296: cmp/eq   #2,r0
+06c298: bf       0x6c2b2
+06c29a: mov      #2,r0
+06c29c: mov.l    0x6c36c,r6   ; =0xfff8c136
+06c29e: mov.b    r0,@(4,r15)
+06c2a0: mov.b    @r6,r0
+06c2a2: mov.b    r0,@(5,r15)
+06c2a4: mov      r15,r5
+06c2a6: add      #4,r5
+06c2a8: mov.l    0x6c370,r2   ; =0x0c06c4a8
+06c2aa: jsr      @r2
+06c2ac: mov      #2,r4
+06c2ae: bra      0x6c2dc
+06c2b0: nop      
+06c2b2: tst      r2,r2
+06c2b4: bf       0x6c2d6
+06c2b6: extu.w   r13,r0
+06c2b8: cmp/eq   #3,r0
+06c2ba: bf       0x6c2d6
+06c2bc: mov.l    0x6c374,r7   ; =0xfff8c130
+06c2be: mov.b    @(5,r7),r0
+06c2c0: mov      #0,r5
+06c2c2: mov.b    r5,@r15
+06c2c4: mov      #3,r4
+06c2c6: mov.b    r0,@(1,r15)
+06c2c8: mov      r15,r5
+06c2ca: mov.b    @(6,r7),r0
+06c2cc: mov.l    0x6c370,r2   ; =0x0c06c4a8
+06c2ce: jsr      @r2
+06c2d0: mov.b    r0,@(2,r15)
+06c2d2: bra      0x6c2dc
+06c2d4: nop      
+06c2d6: mov.l    0x6c34c,r2   ; =0xfff81e20
+06c2d8: jsr      @r2
+06c2da: mov      #0,r4
+06c2dc: add      #8,r15
+06c2de: movmu.l  @r15+,r13
+06c2e0: rts/n    
+06c2e2: rts/n    
+06c2e4: mov.l    r13,@-r15
+06c2e6: mov.l    r14,@-r15
+06c2e8: add      #-8,r15
+06c2ea: movi20   #65280,r13   ; =0x0000ff00
+06c2ee: extu.w   r6,r2
+06c2f0: mov.l    @(16,r15),r1
+06c2f2: mov      #0,r0
+06c2f4: and      r13,r2
+06c2f6: mov      #-8,r14
+06c2f8: mov.b    r0,@r15
+06c2fa: shad     r14,r2
+06c2fc: mov.b    r0,@(1,r15)
+06c2fe: extu.b   r6,r14
+06c300: mov.b    r0,@(2,r15)
+06c302: mov      #1,r6
+06c304: mov.b    r0,@(4,r15)
+06c306: extu.w   r1,r1
+06c308: mov.b    r0,@(5,r15)
+06c30a: extu.w   r4,r0
+06c30c: mov.l    0x6c35c,r13   ; =0x0c090e38
+06c30e: cmp/eq   #64,r0
+06c310: bt/s     0x6c318
+06c312: mov.b    r6,@r13
+06c314: bra      0x6c47a
+06c316: nop      
+06c318: extu.w   r5,r0
+06c31a: cmp/eq   #3,r0
+06c31c: bt       0x6c322
+06c31e: bra      0x6c47a
+06c320: nop      
+06c322: tst      r1,r1
+06c324: bt       0x6c32a
+06c326: bra      0x6c47a
+06c328: nop      
+06c32a: extu.w   r7,r6
+06c32c: movi20   #32770,r4   ; =0x00008002
